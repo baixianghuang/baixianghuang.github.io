@@ -30,293 +30,317 @@
 	<header class="site-header">
 		<div class="container">
 			<div class="header-bar">
-				<h1 class="site-title"><a href="/">Baixiang Huang</a></h1>
+				<p class="site-title"><a href="/">Baixiang Huang</a></p>
 				<nav class="site-nav" aria-label="Primary">
 					<a href="#about">About</a>
 					<a href="#publications">Publications</a>
 					<a href="#tools">Tools</a>
 					<a href="#blog">Blog</a>
-					<!-- <a href="CV_Baixiang_Huang.pdf">CV</a> -->
-				</nav>·
+					<a href="personal.html">Personal</a>
+				</nav>
 			</div>
 		</div>
 	</header>
 
 	<main class="container">
 		<section id="about" class="about-section">
-			<h2>About</h2>
 			<div class="about">
 				<img class="portrait" src="assets/img/profile.png" width="506" height="517"
 					alt="Sketched portrait of Baixiang Huang">
-				<div>
-					<p>Hi there! I&#8217;m Baixiang, a CS PhD candidate at <a href="https://www.emory.edu/">Emory
-							University</a>, advised by Dr.&nbsp;<a href="https://www.cs.emory.edu/~kshu5/">Kai Shu</a>.
-						My
-						research focuses on building controllable LLMs and agents across various dimensions: factuality
-						[<a href="https://arxiv.org/pdf/2410.16251" target="_blank" rel="noreferrer noopener">ICLR'25</a>,
-						<a href="https://www.taylorfrancis.com/chapters/edit/10.1201/9781003599913-7/factuality-large-language-models-baixiang-huang-haoran-wang-kai-shu" target="_blank" rel="noreferrer noopener">Book Chapter</a>],
-	
-						safety [<a href="https://arxiv.org/abs/2407.20224" target="_blank"
-							rel="noreferrer noopener">AAAI'26</a>]
-						and ethical alignment [<a href="https://arxiv.org/abs/2506.20606" target="_blank"
-							rel="noreferrer noopener">AAAI'26</a>],
-						and personalization [<a href="https://arxiv.org/abs/2512.13676" target="_blank"
-							rel="noreferrer noopener">arXiv'25</a>, <a href="https://openreview.net/pdf/b73f89ec39dbefc471564fa943e3d6b2026da5f7.pdf" target="_blank"
-							rel="noreferrer noopener">NeurIPS'26</a>],
-						particularly through <a href="https://model-editing.github.io">model editing</a> 🛠️, a
-						technique
-						that enables precise and efficient modifications to LLMs while preserving their
-						overall capabilities.</p>
+				
+				<div class="bio">
+					<p>Hi there! I&#8217;m Baixiang, a final-year CS PhD candidate at <a href="https://www.emory.edu/">Emory
+						University</a>, advised by Dr.&nbsp;<a href="https://www.cs.emory.edu/~kshu5/">Kai Shu</a>. I have interned
+						at Google, working on RAG security, and twice at Amazon, working on agent reliability and LLM personalization.</p>
 
-					<p>Previously, I have worked on <a href="https://llm-authorship.github.io">authorship
-							attribution</a>
-						[<a href="https://arxiv.org/abs/2403.08213">EMNLP'24</a>,
-						<a href="https://arxiv.org/abs/2408.08946">KDD'25</a>], which aims to identify the author (or LLM) of a
-						text based on their unique writing style.
-					</p>
+					<p>My research aims to make LLMs and agents <strong>controllable</strong>, so that their behavior can be
+						reliably corrected and adapted. I mainly work on <a href="https://model-editing.github.io">model editing</a> 🛠️:
+						targeted updates that change specific behaviors while aiming to preserve everything else. I focus on:</p>
 
-					<p>In my free time, I enjoy the outdoors 🏔️🧗‍♂️ and staying active, especially running 🏃‍♂️ and
-						weightlifting. I also find joy in cooking 🥘, baking 🍰, and playing 🎹 🎸.</p>
+					<ul class="link-list">
+						<li><strong>Agent reliability:</strong> correcting tool-use agents when they violate standard operating procedures in long-horizon tasks
+							[<a href="https://openreview.net/forum?id=PnFFh1i0TB" target="_blank" rel="noreferrer noopener">ICLR'27</a>]</li>
+						<li><strong>Safety and security:</strong> steering agents&#8217; ethical behavior and exposing how editing can inject harm
+							[<a href="https://arxiv.org/abs/2506.20606" target="_blank" rel="noreferrer noopener">AAAI'26 Oral</a>,
+							<a href="https://arxiv.org/abs/2407.20224" target="_blank" rel="noreferrer noopener">AAAI'26</a>]</li>
+						<li><strong>Factuality:</strong> examining how hallucinations are measured and whether knowledge editing really corrects them
+							[<a href="https://arxiv.org/abs/2410.16251" target="_blank" rel="noreferrer noopener">ICLR'25</a>,
+							<a href="https://arxiv.org/abs/2610.38520" target="_blank" rel="noreferrer noopener">arXiv'26</a>,
+							<a href="https://www.taylorfrancis.com/chapters/edit/10.1201/9781003599913-7/factuality-large-language-models-baixiang-huang-haoran-wang-kai-shu" target="_blank" rel="noreferrer noopener">Book Chapter</a>]</li>
+						<li><strong>Personalization:</strong> encoding user preferences into model weights and benchmarking personal agents
+							[<a href="https://arxiv.org/abs/2512.13676" target="_blank" rel="noreferrer noopener">arXiv'25</a>,
+							<a href="https://openreview.net/pdf/b73f89ec39dbefc471564fa943e3d6b2026da5f7.pdf" target="_blank" rel="noreferrer noopener">NeurIPS'26 D&amp;B</a>]</li>
+					</ul>
+
+					<p>Previously, I worked on <a href="https://llm-authorship.github.io">authorship attribution</a>:
+						identifying the author (or LLM) behind a text from its writing style
+						[<a href="https://arxiv.org/abs/2403.08213" target="_blank" rel="noreferrer noopener">EMNLP'24 Findings</a>,
+						<a href="https://arxiv.org/abs/2408.08946" target="_blank" rel="noreferrer noopener">SIGKDD Explorations'24</a>].</p>
+
+					<!-- <p>Outside research, I enjoy the outdoors, cooking, and music. <a href="personal.html">More about me</a>.</p> -->
 
 					<nav class="social" aria-label="Social links">
 						<a href="https://www.linkedin.com/in/baixiang-huang-1b2105158/">LinkedIn</a>
 						<a href="https://scholar.google.com/citations?user=UCY1og0AAAAJ&amp;hl=en" target="_blank"
 							rel="noreferrer noopener">Google Scholar</a>
 						<a href="https://github.com/baixianghuang" target="_blank" rel="noreferrer noopener">GitHub</a>
-						<a href="mailto:baixiang.huang@emory.edu">Email</a>
 						<a href="https://twitter.com/BaixHuang" target="_blank" rel="noreferrer noopener">Twitter</a>
 					</nav>
+					<div class="callout">
+						<p><strong>I&#8217;m looking for full-time research scientist and applied scientist roles starting in Summer 2027.</strong></p>
+						<div class="actions">
+							<a class="btn btn-primary" href="mailto:baixiang.huang@emory.edu">Email me</a>
+							<a class="btn" href="uploads/CV_Baixiang_Huang.pdf">CV</a>
+						</div>
+					</div>
 				</div>
 			</div>
 		</section>
 
 		<section id="publications">
-			<h2>Publications</h2>
+			<h2>Selected Publications</h2>
+			<!-- <p class="note">First-author and co-first-author papers.</p> -->
 			<ul class="pub-list">
-
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">Agents' Last Exam <span class="pub-venue">[NeurIPS'26]</span></span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							Yiyou Sun, and many others including <span class="me">Baixiang Huang</span>.<br>
-							[<a href="https://arxiv.org/pdf/2606.05405" target="_blank" rel="noreferrer noopener">PDF</a>]
-							[<a href="https://github.com/rdi-berkeley/agents-last-exam/" target="_blank" rel="noreferrer noopener">GitHub</a>]
-							[<a href="https://agents-last-exam.org" target="_blank" rel="noreferrer noopener">Project Website</a>]
+					<div class="pub-tags"><span class="pub-venue">ICLR 2027</span></div>
+					<div class="pub-body">
+						<h3 class="pub-title">Procedural Editing: Closed-Loop Repair of SOP Violations in Tool-Use LLM Agents</h3>
+						<div class="pub-meta">
+						<span class="me">Baixiang Huang</span>, Boshi Huang, Hao Chen, Ziji Zhang, Pei Chen, Kangda Wei, Changsheng Wang, Jin Lai, Jing Huang.<br>
+						[<a href="https://openreview.net/forum?id=PnFFh1i0TB" target="_blank" rel="noreferrer noopener">Paper</a>]
 						</div>
 					</div>
 				</li>
 
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces <span class="pub-venue">[NeurIPS'26]</span></span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							Weizhi Zhang, and many others including <span class="me">Baixiang Huang</span>.<br>
-							[<a href="https://openreview.net/pdf/b73f89ec39dbefc471564fa943e3d6b2026da5f7.pdf" target="_blank" rel="noreferrer noopener">PDF</a>]
-							<!-- [<a href="https://github.com/rdi-berkeley/agents-last-exam/" target="_blank" rel="noreferrer noopener">GitHub</a>]
-							[<a href="https://agents-last-exam.org" target="_blank" rel="noreferrer noopener">Project Website</a>] -->
+					<div class="pub-tags"><span class="pub-venue">AAAI 2026 Oral</span></div>
+					<div class="pub-body">
+						<h3 class="pub-title">Model Editing as a Double-Edged Sword: Steering Agent Ethical Behavior Toward Beneficence or Harm</h3>
+						<div class="pub-meta">
+						<span class="me">Baixiang Huang</span>, Zhen Tan, Haoran Wang, Zijie Liu, Dawei Li, Ali Payani, Huan Liu, Tianlong Chen, Kai Shu.<br>
+						[<a href="https://arxiv.org/abs/2506.20606" target="_blank" rel="noreferrer noopener">Paper</a>]
+						[<a href="https://github.com/baixianghuang/behavior-edit" target="_blank" rel="noreferrer noopener">GitHub</a>]
+						[<a href="https://model-editing.github.io" target="_blank" rel="noreferrer noopener">Website</a>]
 						</div>
 					</div>
 				</li>
 
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">DrugReason: Dynamic Multi-View Reasoning over Knowledge Graph and Language Evidence for Drug Repurposing <span class="pub-venue">[EMNLP 2026]</span></span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							Zijie Liu, Hongxuan Li, Zhen Tan, Jinhao Duan, <span class="me">Baixiang Huang</span>, Zunpeng Liu, Kai Shu, Tianlong Chen.<br>
-							[<a href="https://arxiv.org/pdf/2609.06779" target="_blank" rel="noreferrer noopener">PDF</a>]
+					<div class="pub-tags"><span class="pub-venue">AAAI 2026</span></div>
+					<div class="pub-body">
+						<h3 class="pub-title">Can Editing LLMs Inject Harm?</h3>
+						<div class="pub-meta">
+						Canyu Chen<sup>*</sup>, <span class="me">Baixiang Huang</span><sup>*</sup>, Zekun Li,
+						Zhaorun Chen, Shiyang Lai, Xiongxiao Xu, Jia-Chen Gu, Jindong Gu, Huaxiu Yao, Chaowei Xiao,
+						Xifeng Yan, William Wang, Philip Torr, Dawn Song, Kai Shu. (<sup>*</sup> Equal
+						Contribution)<br>
+						[<a href="https://arxiv.org/abs/2407.20224">Paper</a>]
+						[<a href="https://github.com/llm-editing/editing-attack">GitHub</a>]
+						[<a href="https://llm-editing.github.io/">Website</a>]
 						</div>
 					</div>
 				</li>
 
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">Model Editing as a Double-Edged Sword: Steering Agent Ethical Behavior Toward Beneficence or Harm <span class="pub-venue">[AAAI 2026 Oral]</span></span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							<span class="me">Baixiang Huang</span>, Zhen Tan, Haoran Wang, Zijie Liu, Dawei Li, Ali Payani, Huan Liu, Tianlong Chen, Kai Shu.<br>
-							[<a href="https://arxiv.org/abs/2506.20606" target="_blank" rel="noreferrer noopener">PDF</a>]
-							[<a href="https://github.com/baixianghuang/behavior-edit" target="_blank" rel="noreferrer noopener">GitHub</a>]
-							[<a href="https://model-editing.github.io" target="_blank" rel="noreferrer noopener">Project Website</a>]
-						</div>
-					</div>
-				</li>
-				<li>
-					<div class="pub-head">
-						<span class="pub-title">Can Editing LLMs Inject Harm? [AAAI 2026]</span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							Canyu Chen<sup>*</sup>, <span class="me">Baixiang Huang</span><sup>*</sup>, Zekun Li,
-							Zhaorun Chen, Shiyang Lai, Xiongxiao Xu, Jia-Chen Gu, Jindong Gu, Huaxiu Yao, Chaowei Xiao,
-							Xifeng Yan, William Wang, Philip Torr, Dawn Song, Kai Shu. (<sup>*</sup> Equal
-							Contribution)<br>
-							[<a href="https://arxiv.org/abs/2407.20224">arXiv</a>]
-							[<a href="https://github.com/llm-editing/editing-attack">GitHub</a>]
-							[<a href="https://llm-editing.github.io/">Website</a>]
+					<div class="pub-tags"><span class="pub-venue">arXiv 2025</span></div>
+					<div class="pub-body">
+						<h3 class="pub-title">Towards Effective Model Editing for LLM Personalization</h3>
+						<div class="pub-meta">
+						<span class="me">Baixiang Huang</span>, Limeng Cui, Jiapeng Liu, Haoran Wang, Jiawei Xu,
+						Zhuiyue Tan, Yutong Chen, Chen Luo, Yi Liu, Kai Shu.<br>
+						[<a href="https://arxiv.org/pdf/2512.13676">Paper</a>]
+						[<a href="https://github.com/amazon-science/personalization-editing-upqa">GitHub</a>]
+						[<a href="https://model-editing.github.io">Website</a>]
 						</div>
 					</div>
 				</li>
 
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">Rethinking Memory Mechanisms of Foundation Agents in the Second
-							Half [TMLR'26]</span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							Wei-Chieh Huang, and many others including <span class="me">Baixiang Huang</span><br>
-							[<a href="https://arxiv.org/pdf/2602.06052">PDF</a>]
+					<div class="pub-tags"><span class="pub-venue">ICLR 2025</span></div>
+					<div class="pub-body">
+						<h3 class="pub-title">Can Knowledge Editing Really Correct Hallucinations?</h3>
+						<div class="pub-meta">
+						<span class="me">Baixiang Huang</span>, Canyu Chen, Xiongxiao Xu, Ali Payani, Kai Shu.<br>
+						[<a href="https://arxiv.org/abs/2410.16251" target="_blank"
+							rel="noreferrer noopener">Paper</a>]
+						[<a href="https://github.com/baixianghuang/HalluEditBench">GitHub</a>]
+						[<a href="https://llm-editing.github.io/">Website</a>]
 						</div>
 					</div>
 				</li>
 
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">Privacy-Aware Decoding: Mitigating Privacy Leakage of Large Language
-							Models in Retrieval-Augmented Generation [KDD 2026]</span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							Haoran Wang, Xiongxiao Xu, <span class="me">Baixiang Huang</span>, Kai Shu.<br>
-							[<a href="https://arxiv.org/pdf/2508.03098">arXiv</a>]
-							[<a href="https://github.com/wang2226/PAD">GitHub</a>]
+					<div class="pub-tags"><span class="pub-venue">SIGKDD 2024</span></div>
+					<div class="pub-body">
+						<h3 class="pub-title">Authorship Attribution in the Era of LLMs: Problems, Methodologies, and Challenges</h3>
+						<div class="pub-meta">
+						<span class="me">Baixiang Huang</span>, Canyu Chen, Kai Shu.<br>
+						[<a href="https://arxiv.org/abs/2408.08946">Paper</a>]
+						[<a href="https://github.com/llm-authorship/survey">Paper List</a>]
+						[<a href="https://llm-authorship.github.io/">Website</a>]
 						</div>
 					</div>
 				</li>
+
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">Can Knowledge Editing Really Correct Hallucinations? [ICLR 2025]</span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							<span class="me">Baixiang Huang</span>, Canyu Chen, Xiongxiao Xu, Ali Payani, Kai Shu.<br>
-							[<a href="https://arxiv.org/abs/2410.16251" target="_blank"
-								rel="noreferrer noopener">arXiv</a>]
-							[<a href="https://github.com/baixianghuang/HalluEditBench">GitHub</a>]
-							[<a href="https://llm-editing.github.io/">Website</a>]
+					<div class="pub-tags"><span class="pub-venue">EMNLP 2024</span></div>
+					<div class="pub-body">
+						<h3 class="pub-title">Can Large Language Models Identify Authorship?</h3>
+						<div class="pub-meta">
+						<span class="me">Baixiang Huang</span>, Canyu Chen, Kai Shu.<br>
+						[<a href="https://arxiv.org/abs/2403.08213">Paper</a>]
+						[<a href="https://github.com/baixianghuang/authorship-llm">GitHub</a>]
 						</div>
 					</div>
 				</li>
+
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">SST: Multi-Scale Hybrid Mamba-Transformer Experts for Long-Short Range
-							Time Series Forecasting [CIKM 2025]</span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							Xiongxiao Xu, Canyu Chen, Yueqing Liang, <span class="me">Baixiang Huang</span>, Guangji
-							Bai, Liang Zhao, Kai Shu.<br>
-							[<a href="https://arxiv.org/pdf/2404.14757">arXiv</a>]
-							[<a href="https://github.com/XiongxiaoXu/Mambaformer-in-Time-Series">GitHub</a>]
+					<div class="pub-tags"><span class="pub-venue">SIGSPATIAL 2023</span></div>
+					<div class="pub-body">
+						<h3 class="pub-title">TAP: A Comprehensive Data Repository for Traffic Accident Prediction in Road Networks</h3>
+						<div class="pub-meta">
+						<span class="me">Baixiang Huang</span>, Bryan Hooi, Kai Shu.<br>
+						[<a href="https://arxiv.org/abs/2304.08640">Paper</a>]
+						[<a href="https://github.com/baixianghuang/travel">GitHub</a>]
 						</div>
 					</div>
 				</li>
+			</ul>
+
+			<h3>Other Publications</h3>
+			<ul class="pub-list">
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">Authorship Attribution in the Era of LLMs: Problems, Methodologies, and
-							Challenges [ACM SIGKDD Exploration 2025]</span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							<span class="me">Baixiang Huang</span>, Canyu Chen, Kai Shu.<br>
-							[<a href="https://arxiv.org/abs/2408.08946">arXiv</a>]
-							[<a href="https://github.com/llm-authorship/survey">Paper List</a>]
-							[<a href="https://llm-authorship.github.io/">Website</a>]
+					<div class="pub-tags"><span class="pub-venue">ICLR 2027</span></div>
+					<details class="pub-body">
+						<summary class="pub-title">SAGE: Self-Attribution-Guided Evolving</summary>
+						<div class="pub-meta">
+						Kangda Wei, Hao Chen, Pei Chen, Zhe Su, Tianyi Wu, Ankit Patel, <span class="me">Baixiang Huang</span>, Changsheng Wang, Qizhang Feng, Boshi Huang, Jing Huang, Dongmei Jia, Gokce Keskin.<br>
+						[<a href="https://openreview.net/forum?id=AQg5hFhI6b" target="_blank" rel="noreferrer noopener">Paper</a>]
 						</div>
-					</div>
+					</details>
 				</li>
+
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">Can Large Language Models Identify Authorship? [EMNLP 2024 Findings]</span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							<span class="me">Baixiang Huang</span>, Canyu Chen, Kai Shu.<br>
-							[<a href="https://arxiv.org/abs/2403.08213.pdf">arXiv</a>]
-							[<a href="https://github.com/baixianghuang/authorship-llm">GitHub</a>]
+					<div class="pub-tags"><span class="pub-venue">NeurIPS 2026 D&amp;B</span></div>
+					<details class="pub-body">
+						<summary class="pub-title">Agents' Last Exam</summary>
+						<div class="pub-meta">
+						Yiyou Sun, and many others including <span class="me">Baixiang Huang</span>.<br>
+						[<a href="https://arxiv.org/pdf/2606.05405" target="_blank" rel="noreferrer noopener">Paper</a>]
+						[<a href="https://github.com/rdi-berkeley/agents-last-exam/" target="_blank" rel="noreferrer noopener">GitHub</a>]
+						[<a href="https://agents-last-exam.org" target="_blank" rel="noreferrer noopener">Website</a>]
 						</div>
-					</div>
+					</details>
 				</li>
+
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">TAP: A Comprehensive Data Repository for Traffic Accident Prediction in
-							Road Networks [ACM SIGSPATIAL 2023]</span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							<span class="me">Baixiang Huang</span>, Bryan Hooi, Kai Shu.<br>
-							[<a href="https://arxiv.org/abs/2304.08640.pdf">arXiv</a>]
-							[<a href="https://github.com/baixianghuang/travel">GitHub</a>]
+					<div class="pub-tags"><span class="pub-venue">NeurIPS 2026 D&amp;B</span></div>
+					<details class="pub-body">
+						<summary class="pub-title">JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces</summary>
+						<div class="pub-meta">
+						Weizhi Zhang, and many others including <span class="me">Baixiang Huang</span>.<br>
+						[<a href="https://openreview.net/pdf/b73f89ec39dbefc471564fa943e3d6b2026da5f7.pdf" target="_blank" rel="noreferrer noopener">Paper</a>]
+						<!-- [<a href="https://github.com/rdi-berkeley/agents-last-exam/" target="_blank" rel="noreferrer noopener">GitHub</a>]
+						[<a href="https://agents-last-exam.org" target="_blank" rel="noreferrer noopener">Website</a>] -->
 						</div>
-					</div>
+					</details>
+				</li>
+
+				<li>
+					<div class="pub-tags"><span class="pub-venue">EMNLP 2026</span></div>
+					<details class="pub-body">
+						<summary class="pub-title">DrugReason: Dynamic Multi-View Reasoning over Knowledge Graph and Language Evidence for Drug Repurposing</summary>
+						<div class="pub-meta">
+						Zijie Liu, Hongxuan Li, Zhen Tan, Jinhao Duan, <span class="me">Baixiang Huang</span>, Zunpeng Liu, Kai Shu, Tianlong Chen.<br>
+						[<a href="https://arxiv.org/pdf/2609.06779" target="_blank" rel="noreferrer noopener">Paper</a>]
+						</div>
+					</details>
+				</li>
+
+				<li>
+					<div class="pub-tags"><span class="pub-venue">TMLR 2026</span></div>
+					<details class="pub-body">
+						<summary class="pub-title">A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents</summary>
+						<div class="pub-meta">
+						Wei-Chieh Huang, and many others including <span class="me">Baixiang Huang</span><br>
+						[<a href="https://arxiv.org/pdf/2602.06052">Paper</a>]
+						</div>
+					</details>
+				</li>
+
+				<li>
+					<div class="pub-tags"><span class="pub-venue">KDD 2026</span></div>
+					<details class="pub-body">
+						<summary class="pub-title">Privacy-Aware Decoding: Mitigating Privacy Leakage of Large Language Models in Retrieval-Augmented Generation</summary>
+						<div class="pub-meta">
+						Haoran Wang, Xiongxiao Xu, <span class="me">Baixiang Huang</span>, Kai Shu.<br>
+						[<a href="https://arxiv.org/pdf/2508.03098">Paper</a>]
+						[<a href="https://github.com/wang2226/PAD">GitHub</a>]
+						</div>
+					</details>
+				</li>
+
+				<li>
+					<div class="pub-tags"><span class="pub-venue">CIKM 2025</span></div>
+					<details class="pub-body">
+						<summary class="pub-title">SST: Multi-Scale Hybrid Mamba-Transformer Experts for Long-Short Range Time Series Forecasting</summary>
+						<div class="pub-meta">
+						Xiongxiao Xu, Canyu Chen, Yueqing Liang, <span class="me">Baixiang Huang</span>, Guangji
+						Bai, Liang Zhao, Kai Shu.<br>
+						[<a href="https://arxiv.org/pdf/2404.14757">Paper</a>]
+						[<a href="https://github.com/XiongxiaoXu/Mambaformer-in-Time-Series">GitHub</a>]
+						</div>
+					</details>
 				</li>
 			</ul>
 
 			<h3>Preprints</h3>
 			<ul class="pub-list">
-
-
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline [arXiv'26]</span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							Jiawei Xu, Arief Koesdwiady, Sisong Bei, Yan Han, <span class="me">Baixiang Huang</span>, Dakuo Wang, Yutong Chen, Zheshen Wang, Peihao Wang, Pan Li, Ying Ding.<br>
-							[<a href="https://arxiv.org/pdf/2601.12307">PDF</a>]
+					<div class="pub-tags"><span class="pub-venue">arXiv 2026</span></div>
+					<details class="pub-body">
+						<summary class="pub-title">Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline</summary>
+						<div class="pub-meta">
+						Jiawei Xu, Arief Koesdwiady, Sisong Bei, Yan Han, <span class="me">Baixiang Huang</span>, Dakuo Wang, Yutong Chen, Zheshen Wang, Peihao Wang, Pan Li, Ying Ding.<br>
+						[<a href="https://arxiv.org/pdf/2601.12307">Paper</a>]
 						</div>
-					</div>
-				</li>
-				
-				<li>
-					<div class="pub-head">
-						<span class="pub-title">Who's Your Judge? On the Detectability of LLM-Generated Judgments [arXiv'25]</span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							Dawei Li, Zhen Tan, Chengshuai Zhao, Bohan Jiang, <span class="me">Baixiang Huang</span>,
-							Pingchuan Ma, Abdullah Alnaibari, Kai Shu, Huan Liu.<br>
-							[<a href="https://arxiv.org/pdf/2509.25154">arXiv</a>]
-							[<a href="https://github.com/David-Li0406/Judgment-Detection">GitHub</a>]
-							[<a href="https://llm-as-a-judge.github.io">Website</a>]
-						</div>
-					</div>
+					</details>
 				</li>
 
 				<li>
-					<div class="pub-head">
-						<span class="pub-title">Towards Effective Model Editing for LLM Personalization [arXiv'25]</span>
-					</div>
-					<div class="pub-meta">
-						<div class="pub-meta-inner">
-							<span class="me">Baixiang Huang</span>, Limeng Cui, Jiapeng Liu, Haoran Wang, Jiawei Xu,
-							Zhuiyue Tan, Yutong Chen, Chen Luo, Yi Liu, Kai Shu.<br>
-							[<a href="https://arxiv.org/pdf/2512.13676">arXiv</a>]
-							[<a href="https://github.com/amazon-science/personalization-editing-upqa">GitHub</a>]
-							[<a href="https://model-editing.github.io">Website</a>]
+					<div class="pub-tags"><span class="pub-venue">arXiv 2026</span></div>
+					<details class="pub-body">
+						<summary class="pub-title">What Hallucinations Have We Measured? Semantic Illusion, Confabulation, and Expressed Uncertainty</summary>
+						<div class="pub-meta">
+						Hazel H. Kim, and many others including <span class="me">Baixiang Huang</span>.<br>
+						[<a href="https://arxiv.org/abs/2610.38520" target="_blank" rel="noreferrer noopener">Paper</a>]
 						</div>
-					</div>
+					</details>
 				</li>
-				
+
+				<li>
+					<div class="pub-tags"><span class="pub-venue">arXiv 2025</span></div>
+					<details class="pub-body">
+						<summary class="pub-title">Who's Your Judge? On the Detectability of LLM-Generated Judgments</summary>
+						<div class="pub-meta">
+						Dawei Li, Zhen Tan, Chengshuai Zhao, Bohan Jiang, <span class="me">Baixiang Huang</span>,
+						Pingchuan Ma, Abdullah Alnaibari, Kai Shu, Huan Liu.<br>
+						[<a href="https://arxiv.org/pdf/2509.25154">Paper</a>]
+						[<a href="https://github.com/David-Li0406/Judgment-Detection">GitHub</a>]
+						[<a href="https://llm-as-a-judge.github.io">Website</a>]
+						</div>
+					</details>
+				</li>
 			</ul>
-			<!-- <p class="note"></p> -->
+
 		</section>
 
 		<section id="tools">
 			<h2>Tools and Resources</h2>
 			<ul class="link-list">
 				<li><a href="https://llm-authorship.github.io/#detectors">LLM-generated Text Detectors/Humanizers</a></li>
-				<li><a href="https://x.com/BaixHuang/status/1816286407830180097">BibTeX to Markdown Converter: Convert
-						BibTeX files into clean Markdown paper lists with PDF links</a></li>
-				<li><a href="https://x.com/BaixHuang/status/1660847778463899648">One-Click Google Scholar BibTeX: Chrome
-						extension to instantly copy BibTeX citations from Google Scholar with a single click</a></li>
+				<li><a href="https://x.com/BaixHuang/status/1816286407830180097">BibTeX to Markdown Converter</a>: convert BibTeX files into clean Markdown paper lists with PDF links</li>
+				<li><a href="https://x.com/BaixHuang/status/1660847778463899648">One-Click Google Scholar BibTeX</a>: Chrome extension to copy BibTeX citations from Google Scholar with a single click</li>
 			</ul>
 		</section>
 

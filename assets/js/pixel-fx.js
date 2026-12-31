@@ -5,11 +5,11 @@
    dim until energy reaches them, then ignite in the site's tan/gold and
    radiate. Energy comes from three sources:
      • proximity   — dots near the cursor glow
-     • ripples      — pointer movement (and autoplay) spawn expanding rings
-     • autoplay     — a slow virtual cursor drifts across the box on its own,
-                      so the header keeps breathing with no interaction
+     • ripples      — pointer movement spawns expanding rings
+     • autoplay     — optional: a virtual cursor drifts across the box
+                      (currently unused, so nothing moves behind the nav)
 
-   Applied to the header bar (autoplay + idle shimmer) and to every social
+   Applied to the header bar (one ring on load, glow on hover) and to every social
    chip (glow on hover / keyboard focus). Pure canvas, no dependencies.
    Honors prefers-reduced-motion and only animates while there's something
    to show, then settles to a static frame.
@@ -22,7 +22,7 @@
 
 	/* --- palette (from the CSS design tokens) ----------------------------- */
 	var BASE = [20, 33, 61];      // --foreground  (#14213d) dim dots
-	var GLOW = [181, 136, 99];    // --primary     (#b58863) warm glow
+	var GLOW = [181, 136, 99];    // decorative tan, lighter than --primary
 	var HOT  = [245, 217, 168];   // bright gold core at full intensity
 
 	function lerp(a, b, t) { return a + (b - a) * t; }
@@ -248,6 +248,10 @@
 		}
 
 		layout();
+		// One ring on load, then the grid rests until the pointer arrives.
+		if (opts.intro && !reduceMotion) {
+			ripples.push({ x: 0, y: cssH / 2, born: performance.now() });
+		}
 		kick();
 	}
 
@@ -255,7 +259,7 @@
 	function init() {
 		var header = document.querySelector(".header-bar");
 		if (header) {
-			PixelGrid(header, { autoplay: true, idleShimmer: true });
+			PixelGrid(header, { intro: true });
 		}
 
 		// Treat the social chips as "buttons".
